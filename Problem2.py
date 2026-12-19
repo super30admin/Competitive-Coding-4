@@ -1,5 +1,5 @@
 # Time Complexity : O(n)
-# Space Complexity : O(1)
+# Space Complexity : O(h)
 # Did this code successfully run on Leetcode : Yes
 # Any problem you faced while coding this : No
 #Approach: 1. Given function returns a boolean value, to check the heigh of subtrees define a height function.
